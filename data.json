@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T18:03+09:00",
+ "updated": "2026-12-07T22:43+09:00",
  "stats": {
-  "cum_pct": 0.6163708315711558,
+  "cum_pct": 0.42147150199174366,
   "trades": 9,
   "win_rate": 0.0,
   "since": "2026-12-01"
@@ -29,7 +29,7 @@
   },
   {
    "date": "2026-12-07",
-   "cum_pct": 0.6163708315711558
+   "cum_pct": 0.42147150199174366
   }
  ],
  "bench": {
@@ -149,8 +149,8 @@
   },
   {
    "id": "fx",
-   "last": 1311.51,
-   "chg_pct": -0.3707111743867064,
+   "last": 1312.78,
+   "chg_pct": -0.27423372339440144,
    "spark": [
     1324.77,
     1326.81,
@@ -181,7 +181,7 @@
     1327.48,
     1325.58,
     1316.39,
-    1311.51
+    1312.78
    ],
    "date": "2026-12-07"
   }
@@ -1417,42 +1417,42 @@
    "as_of": "2026-12-04",
    "picks": [
     {
-     "symbol": "MRNA",
-     "rank": 1,
-     "score_pct": 444.6,
-     "sector": "Healthcare"
-    },
-    {
      "symbol": "VEEV",
-     "rank": 2,
+     "rank": 1,
      "score_pct": 80.0,
      "sector": "Healthcare"
     },
     {
+     "symbol": "CRL",
+     "rank": 2,
+     "score_pct": 79.9,
+     "sector": "Healthcare"
+    },
+    {
      "symbol": "SWK",
-     "rank": 5,
+     "rank": 4,
      "score_pct": 50.8,
      "sector": "Industrials"
     },
     {
      "symbol": "MPC",
-     "rank": 6,
+     "rank": 5,
      "score_pct": 49.9,
      "sector": "Energy"
     },
     {
      "symbol": "ACN",
-     "rank": 9,
+     "rank": 8,
      "score_pct": 48.3,
      "sector": "Technology"
     }
    ],
    "top30_sectors": {
-    "Healthcare": 12,
+    "Healthcare": 11,
     "Industrials": 3,
     "Energy": 3,
     "Technology": 8,
-    "Financial Services": 1,
+    "Financial Services": 2,
     "Consumer Cyclical": 3
    },
    "spy_slots": 0
